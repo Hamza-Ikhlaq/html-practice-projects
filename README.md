@@ -10,6 +10,7 @@ A collection of small projects I build to practice semantic HTML.
 | 2   | Multipage Website        | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website)       |
 | 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | [roadmap.sh](https://roadmap.sh/projects/pricing-comparison-table) |
 | 4   | Blog Post Page           | [`blog-post-page`](./blog-post-page)                       | [roadmap.sh](https://roadmap.sh/projects/blog-post-page)           |
+| 5   | Contact Form             | [`contact-form`](./contact-form)                           | [roadmap.sh](https://roadmap.sh/projects/contact-form)             |
 
 ## 1. Single-Page CV
 
@@ -65,6 +66,19 @@ A semantic HTML blog article about the importance of semantic markup, with navig
 - Semantic `<figure>`, `<figcaption>`, `<blockquote>` and `<cite>` elements
 - Benefits list and inline/code block examples
 - Author, description and viewport metadata
+
+## 5. Contact Form
+
+A semantic HTML contact form for Acme Support that collects a visitor's name, email, subject, message and referral source.
+
+### Features
+
+- Text, email, select, textarea, radio and checkbox form inputs
+- Labels associated with each form control
+- Required fields and a minimum message length
+- Fieldset and legend for grouped referral options
+- POST form submission and a send-message button
+- Header, navigation and footer structure
 
 ### Run locally
 
