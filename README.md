@@ -4,10 +4,11 @@ A collection of small projects I build to practice semantic HTML.
 
 ## Projects
 
-| #   | Project           | Location                                                   | Brief                                                        |
-| --- | ----------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |
-| 1   | Single-Page CV    | [`single-page-cv.html`](./single-page-cv.html)             | [roadmap.sh](https://roadmap.sh/projects/single-page-cv)     |
-| 2   | Multipage Website | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website) |
+| #   | Project                  | Location                                                   | Brief                                                        |
+| --- | ------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------ |
+| 1   | Single-Page CV           | [`single-page-cv.html`](./single-page-cv.html)             | [roadmap.sh](https://roadmap.sh/projects/single-page-cv)     |
+| 2   | Multipage Website        | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website) |
+| 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | HTML table practice                                          |
 
 ## 1. Single-Page CV
 
@@ -40,6 +41,17 @@ A basic HTML-only personal portfolio website split across multiple pages. It est
 - Favicon links
 - Home page portfolio sections
 - HTML contact form
+
+## 3. Pricing Comparison Table
+
+A semantic HTML pricing comparison table that displays storage, project limits and support options for three plans.
+
+### Features
+
+- `<table>`, `<caption>`, `<thead>`, `<tbody>` and `scope` attributes for accessible table structure
+- Comparison of Free, Pro and Business plans
+- Shared plan information using a `rowspan`
+- Header and footer navigation elements
 
 ### Run locally
 
