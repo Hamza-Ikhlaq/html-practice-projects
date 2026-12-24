@@ -4,11 +4,11 @@ A collection of small projects I build to practice semantic HTML.
 
 ## Projects
 
-| #   | Project                  | Location                                                   | Brief                                                        |
-| --- | ------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------ |
-| 1   | Single-Page CV           | [`single-page-cv.html`](./single-page-cv.html)             | [roadmap.sh](https://roadmap.sh/projects/single-page-cv)     |
-| 2   | Multipage Website        | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website) |
-| 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | HTML table practice                                          |
+| #   | Project                  | Location                                                   | Brief                                                              |
+| --- | ------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------------ |
+| 1   | Single-Page CV           | [`single-page-cv.html`](./single-page-cv.html)             | [roadmap.sh](https://roadmap.sh/projects/single-page-cv)           |
+| 2   | Multipage Website        | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website)       |
+| 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | [roadmap.sh](https://roadmap.sh/projects/pricing-comparison-table) |
 
 ## 1. Single-Page CV
 
