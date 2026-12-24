@@ -9,6 +9,7 @@ A collection of small projects I build to practice semantic HTML.
 | 1   | Single-Page CV           | [`single-page-cv.html`](./single-page-cv.html)             | [roadmap.sh](https://roadmap.sh/projects/single-page-cv)           |
 | 2   | Multipage Website        | [`multipage-website-project`](./multipage-website-project) | [roadmap.sh](https://roadmap.sh/projects/basic-html-website)       |
 | 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | [roadmap.sh](https://roadmap.sh/projects/pricing-comparison-table) |
+| 4   | Blog Post Page           | [`blog-post-page`](./blog-post-page)                       | [roadmap.sh](https://roadmap.sh/projects/blog-post-page)           |
 
 ## 1. Single-Page CV
 
@@ -52,6 +53,18 @@ A semantic HTML pricing comparison table that displays storage, project limits a
 - Comparison of Free, Pro and Business plans
 - Shared plan information using a `rowspan`
 - Header and footer navigation elements
+
+## 4. Blog Post Page
+
+A semantic HTML blog article about the importance of semantic markup, with navigation, article metadata, lists, images and code examples.
+
+### Features
+
+- Semantic `<header>`, `<nav>`, `<main>`, `<article>` and `<footer>` elements
+- Article title and author/date metadata
+- Semantic `<figure>`, `<figcaption>`, `<blockquote>` and `<cite>` elements
+- Benefits list and inline/code block examples
+- Author, description and viewport metadata
 
 ### Run locally
 
