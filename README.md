@@ -11,6 +11,7 @@ A collection of small projects I build to practice semantic HTML.
 | 3   | Pricing Comparison Table | [`pricing-comparison-table`](./pricing-comparison-table)   | [roadmap.sh](https://roadmap.sh/projects/pricing-comparison-table) |
 | 4   | Blog Post Page           | [`blog-post-page`](./blog-post-page)                       | [roadmap.sh](https://roadmap.sh/projects/blog-post-page)           |
 | 5   | Contact Form             | [`contact-form`](./contact-form)                           | [roadmap.sh](https://roadmap.sh/projects/contact-form)             |
+| 6   | Photo Showcase           | [`photo-showcase`](./photo-showcase)                       | [roadmap.sh](https://roadmap.sh/projects/photo-showcase)           |
 
 ## 1. Single-Page CV
 
@@ -79,6 +80,19 @@ A semantic HTML contact form for Acme Support that collects a visitor's name, em
 - Fieldset and legend for grouped referral options
 - POST form submission and a send-message button
 - Header, navigation and footer structure
+
+## 6. Photo Showcase
+
+A semantic HTML photo gallery for Acme Photography featuring nature images, descriptive captions and an embedded video.
+
+### Features
+
+- Multiple accessible images with descriptive alternative text
+- Fixed image dimensions
+- Semantic `<figure>` and `<figcaption>` elements
+- HTML5 video player with controls and a poster image
+- Header, navigation and footer structure
+- Local image and video assets
 
 ### Run locally
 
